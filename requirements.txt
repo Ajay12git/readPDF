@@ -1,0 +1,7 @@
+openai
+langchain
+faiss-cpu
+PyPDF2
+gradio
+tqdm
+
